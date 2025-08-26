@@ -1,0 +1,97 @@
+.product-detail-container {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  align-items: flex-start;
+}
+
+.product-detail-image img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.product-detail-info {
+  flex: 0.5;
+  display: flex ;
+  flex-direction: column ;
+  justify-content: flex-start ;
+}
+
+.product-detail-info h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.product-detail-info p {
+  margin: 0.5rem 0;
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #166534;
+}
+
+.quantity-container input {
+  width: 60px ;
+  margin-left: 1px ;
+}
+
+.buttons {
+  margin-top: 15px ;
+  display: flex;
+  gap: 10px;
+}
+
+.ad-btn, .checkout-btn {
+  padding: 0.5rem 1.0rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.ad-btn {
+  background-color: #166534;
+  color: white;
+}
+
+.checkout-btn {
+  background-color: #eab308;
+ color: black;
+}
+
+/* 🔥 Responsive design */
+@media (max-width: 768px) {
+  .product-detail-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+  .product-image img {
+    width: 90%;
+    max-width: 400px;
+  }
+
+  .product-info {
+    align-items: center;
+  }
+
+  .quantity-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .buttons {
+    flex-direction: column;
+    width: 100%;
+    max-width: 300px;
+  }
+
+ 

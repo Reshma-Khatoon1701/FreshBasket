@@ -1,0 +1,152 @@
+.banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  min-height: 90vh;
+  position: relative;
+   padding-left: 10vw;
+}
+
+.banner h1 {
+  color: #0b0b0b;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 3rem;
+  font-weight: bold;
+  padding-left: 10vw;
+}
+
+.banner p {
+  color: #100f0f !important;
+  text-align: center;
+  margin: 0 auto;
+  max-width: 600px;
+  font-size: 1.25rem;
+  padding-left: 10vw;
+}
+
+.banner .z-10 button {
+  margin-top: 1rem; /* Increase this value for more space */
+  padding: 0.5rem 0.5rem;   /* Bigger vertical and horizontal padding */
+  font-size: 1rem;
+  border-radius: 2rem;
+}
+
+/* Header container */
+header {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #16a34a; 
+  color: white;
+}
+
+/* Brand name */
+header div {
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Navbar */
+.navbar ul {
+  display: flex;
+  gap: 1.5rem; 
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+.navbar a.active {
+  border-bottom: 2px solid white; 
+}
+
+.navbar a:hover {
+  color: #f87171; 
+  transition: 0.3s;
+}
+
+.start-shopping-btn {
+  margin-top: 2rem;
+  background-color: #f9f4f4; /* Tailwind red-500 */
+  color: rgb(23, 12, 12);
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  border-radius: 0.75rem; /* rounded-xl */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+  border: none;
+}
+
+.start-shopping-btn:hover {
+  background-color: #dc2626; /* Tailwind red-600 */
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Hamburger button */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+  z-index: 20;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 20px ;
+  align-items: center;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+.navbar {
+  position: absolute;
+  top: 0 ;
+  right: 0 ;
+  width: 100% ;
+  background-color: #166534;
+  display: flex ;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+  transition: 0.3s ease;
+}
+
+  .navbar ul {
+    display: none;
+    flex-direction: column;
+    text-align: center ;
+    padding: 16px 0;
+    gap: 16px ;
+  }
+}
+
+  .navbar.active ul {
+    display: flex;
+  }
+
+
